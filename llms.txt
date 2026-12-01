@@ -8,7 +8,7 @@ Contato: WhatsApp +55 61 99998-6693 · joaomarcelobrandaop@gmail.com
 
 - [Início](https://sitesjm.vercel.app/): projetos feitos, com links para os sites no ar
 - [Como funciona](https://sitesjm.vercel.app/como-funciona.html): pesquisa do negócio, pesquisa do ramo, prévia grátis com mudanças sem limite até o contrato, ajustes mensais
-- [Pacotes e preços](https://sitesjm.vercel.app/pacotes.html): Essencial R$ 900 + R$ 100/mês (1 página); Profissional R$ 1.500 + R$ 80/mês (até 5 páginas); Completo R$ 2.100, 3 meses sem mensalidade e depois R$ 80/mês (várias páginas, até 3 línguas); Assinatura R$ 0 de entrada + R$ 149/mês (fidelidade de 12 meses)
+- [Pacotes e preços](https://sitesjm.vercel.app/pacotes.html): Essencial R$ 900 + R$ 100/mês (1 página); Profissional R$ 1.500 + R$ 80/mês (até 5 páginas); Completo R$ 2.100, 3 meses sem mensalidade e depois R$ 80/mês (várias páginas, até 3 línguas)
 - [Perguntas frequentes](https://sitesjm.vercel.app/perguntas-frequentes.html): preço, mensalidade, domínio, prazo, IA, LGPD
 - [Como aparecer no Google](https://sitesjm.vercel.app/google.html): explicação para leigos de SEO, páginas e IA (contém um exemplo com números inventados, marcado como tal)
 

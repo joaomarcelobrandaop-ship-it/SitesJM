@@ -146,7 +146,7 @@ h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;line-heigh
 
 /* ---------- página: pacotes ---------- */
 .pacotes{background:var(--papel);color:var(--noite);padding:72px 0}
-.planos{display:grid;grid-template-columns:repeat(4,1fr)}
+.planos{display:grid;grid-template-columns:repeat(3,1fr)}
 .plano{padding:30px 26px;display:flex;flex-direction:column;gap:10px;color:var(--papel)}
 .plano h2{font-size:30px}
 .plano .preco strong{font-family:"Bricolage Grotesque";font-size:40px;font-weight:800;color:var(--ipe);font-variant-numeric:tabular-nums}
@@ -168,7 +168,6 @@ h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;line-heigh
 .lado .ex{font-size:15px;opacity:.85}
 .lado .bom{font-weight:600;margin-top:auto}
 .compara .fim{margin-top:32px}
-@media (max-width:1000px){ .planos{grid-template-columns:1fr 1fr} }
 @media (max-width:860px){ .planos,.lista,.lados{grid-template-columns:1fr} }
 
 /* contraste sobre terra: amarelo só em letra grande; texto pequeno em creme cheio */
